@@ -1,0 +1,57 @@
+body{
+    min-height: 800px;
+    display: flex;
+    border: 8px solid black;
+    /* justify-content: flex-start;   */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: row; */
+    /* flex-direction: column; */
+    gap: 20px; /* no need to add margins insteed we can use gap */
+
+    /* column-gap: ;
+    row-gap: ; */     /* These are used to make a gap between the elements */
+    /*flex-wrap: wrap; *//* This will make the elements flow to the next line */
+    /* flex-wrap: nowrap; "NO"wrap */
+    /* justify-content: center;
+    align-items: center;
+    align-content: center; */
+
+}
+
+#box-1{
+    
+    /* flex-shrink: 0; */ /* By using flex shrink on a specific item, it wont shrink if we set it to 0. And the remaining items will shrink. */
+}
+
+.box{
+    /* 1 will be on and 0 will be off */
+    flex-grow: 1; /* This will extand it to cover the whole line */
+    /* flex-shrink: 1; */ /* Prevent overflowing the container */
+    min-width: 100px; /* If we put a min width the element will start overflowing at this point (when its 100px as we written) */
+    height: 200px;
+    width: 200px;
+    background-color: greenyellow;
+    font-size: 40pt;
+    display: flex; 
+    justify-content: center;  /* for main axis (horizontal)*/ 
+    align-items: center;  /* for cross axis (vertical) */
+}
+
+
+/* If we wanna center the whole container . Write display: flex; , flex-direction: coloumn; , align-items: center; */
+
+@media(max-width: 575px){
+    body{
+        flex-wrap: wrap;
+    }
+}
+
+
+
+/* summary */
+
+/* justify-content: Aligns items along the main axis of the container.  
+align-items: Aligns items along the cross axis, which is perpendicular to the main axis.  
+flex-wrap: Determines if items should wrap onto multiple lines.  
+flex-shrink & flex-grow: Control whether items get smaller or bigger relative to others in the container. 
+min-width & max-width: Set limitations on how small or large an item can grow or shrink. */
